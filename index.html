@@ -1,1 +1,125 @@
-<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0e111a"><title>Paradise Games</title><link rel="icon" href="./paradise-tv.webp"><link rel="stylesheet" href="./style.css"></head><body><header><a class="brand" href="./"><img src="./paradise-tv.webp" alt="">Paradise Games</a></header><main><section class="hero"><img class="scene" src="./carpet-studio.webp" alt="Gold-lit platforms in the Paradise TV studio"><div class="herotext"><p class="kicker">PARADISE GAMES</p><h1>Don’t Touch<br>the Carpet</h1><p>Jump between the platforms of a retro TV studio. Touch the carpet and the hoovers wake up.</p><div class="tags"><span>Windows</span><span>50 levels</span><span>TikFinity LIVE</span></div></div></section><section class="footline"><h2>Play with your LIVE</h2><p>Choose gifts in the Paradise launcher to help a run, wake the hoover or start the 60-second reset.</p></section></main><footer>Paradise Games</footer></body></html>
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#151614">
+  <meta name="description" content="Explore 23 original Paradise Games titles built for TikTok LIVE, and try what a viewer can do to a run.">
+  <title>Paradise Games · Games for TikTok LIVE</title>
+  <link rel="icon" href="./paradise-tv.webp" type="image/webp">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./catalogue.js"></script>
+  <script type="module" src="./rehearsal.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="Paradise Games home"><img src="./paradise-tv.webp" alt="" width="38" height="38"><b>PARADISE<span>GAMES</span></b></a>
+      <nav aria-label="Main navigation">
+        <a href="#games">Games</a>
+        <a href="#how">How it works</a>
+        <a class="nav-download" href="#downloads">Launcher <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="signal"><span aria-hidden="true"></span> Games for TikTok LIVE</p>
+        <h1 id="hero-title">Your game.<br><em>Chat’s rules.</em></h1>
+        <p>Take on 23 original games while your viewers change the run with gifts, follows and likes.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#games">Explore the games <span aria-hidden="true">↘</span></a>
+          <a class="button secondary" href="#rehearsal">Try being chat <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <figure class="hero-screen">
+        <div class="screen-image">
+          <img src="./carpet-studio.webp" alt="Golden platforms and a roaming hoover on the Don’t Touch the Carpet TV set" width="1280" height="800" fetchpriority="high">
+        </div>
+        <figcaption>
+          <div><span>Featured game</span><strong>Don’t Touch the Carpet</strong></div>
+          <a href="#games" data-game="dont-touch-the-carpet" aria-label="View Don’t Touch the Carpet">View game <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+    </section>
+
+    <div class="facts">
+      <div class="wrap facts-inner">
+        <div><strong>23</strong><span>Original games</span></div>
+        <div><strong>Windows + macOS</strong><span>Desktop launcher</span></div>
+        <div><strong>TikFinity</strong><span>Real-time audience triggers</span></div>
+      </div>
+    </div>
+
+    <section id="games" class="wrap catalogue" aria-labelledby="games-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">The library</p><h2 id="games-title">Pick your chaos.</h2></div>
+        <p>From a haunted TV set to a runaway parade. Find a game and see how your viewers can get involved.</p>
+      </div>
+      <div class="catalogue-controls">
+        <div id="catalogue-filters" class="catalogue-filters" aria-label="Filter games"></div>
+        <label class="search"><span class="sr-only">Search games</span><span aria-hidden="true">⌕</span><input id="catalogue-search" type="search" placeholder="Search games" autocomplete="off"></label>
+      </div>
+      <p id="catalogue-count" class="catalogue-count" role="status"></p>
+      <div id="catalogue-grid" class="catalogue-grid"></div>
+      <noscript>Enable JavaScript to search and browse the full game catalogue.</noscript>
+      <dialog id="game-dialog" class="game-dialog" aria-labelledby="game-dialog-title"></dialog>
+    </section>
+
+    <section id="how" class="how">
+      <div class="wrap how-inner">
+        <div class="how-copy">
+          <p class="eyebrow">How it works</p>
+          <h2>One stream.<br>Two sides.</h2>
+          <ol class="steps">
+            <li><strong>Pick a game</strong><span>Open a title in the Paradise Games launcher.</span></li>
+            <li><strong>Connect your LIVE</strong><span>Open TikFinity Desktop on Windows, or use a compatible local TikFinity feed on Mac.</span></li>
+            <li><strong>Map the mayhem</strong><span>Choose what a gift, follow or like batch does. Rehearse before you go live.</span></li>
+          </ol>
+        </div>
+
+        <div id="rehearsal" class="rehearsal" aria-labelledby="rehearsal-title">
+          <div class="rehearsal-header"><div><p class="eyebrow">Interactive rehearsal</p><h3 id="rehearsal-title">You’re the audience.</h3></div><span class="rehearsal-tag"><span aria-hidden="true">●</span> Practice</span></div>
+          <div class="demo-screen">
+            <div class="demo-surface">
+              <div><span class="level-label">Current level</span><output id="demo-level">07</output></div>
+              <p id="demo-status" role="status">The run is yours to interrupt.</p>
+            </div>
+            <div class="demo-track" aria-hidden="true"><span id="demo-progress"></span></div>
+          </div>
+          <div class="demo-actions" aria-label="Send a rehearsal action">
+            <button data-demo="up"><strong>+2 levels</strong><span>Help the run</span></button>
+            <button data-demo="down"><strong>−1 level</strong><span>Knock them back</span></button>
+            <button data-demo="reset"><strong>Start reset</strong><span>10-second timer</span></button>
+            <button data-demo="save" disabled><strong>Save the run</strong><span>Cancel the reset</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="downloads" class="wrap downloads" aria-labelledby="download-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">The launcher</p><h2 id="download-title">Get Paradise Games.</h2></div>
+        <p>Public installer downloads haven’t been posted. Here’s what you’ll need when they’re available.</p>
+      </div>
+      <div class="platforms">
+        <article><h3>Windows</h3><p>Paradise Games launcher and TikFinity Desktop for real LIVE events.</p><p class="release-status">Public download pending</p></article>
+        <article><h3>macOS</h3><p>Apple silicon and Intel. A compatible local feed is required for real LIVE events.</p><p class="release-status">Public download pending</p></article>
+      </div>
+    </section>
+
+    <section class="wrap faq" aria-labelledby="faq-title">
+      <div><p class="eyebrow">Before you go LIVE</p><h2 id="faq-title">Quick answers.</h2></div>
+      <div>
+        <details><summary>Can I play without streaming?</summary><p>Yes. Use each game’s rehearsal controls to try effects offline. This page also has a short audience demo you can use without installing anything.</p></details>
+        <details><summary>Does Paradise Games start my stream?</summary><p>Start your broadcast in your usual setup. Paradise Games listens for supported audience events through TikFinity and applies the actions you map.</p></details>
+        <details><summary>How does chat voting work?</summary><p>LIVE Control runs timed ballots. In a configured Minecraft Java world, a winning vote can place or remove a block type in your arena. A tie or empty ballot leaves the arena alone.</p></details>
+        <details><summary>Can I connect a Steam game?</summary><p>You can open an owned game through Steam. LIVE actions require a compatible installed mod that supports the Paradise adapter.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap"><a class="brand" href="./" aria-label="Paradise Games home"><img src="./paradise-tv.webp" alt="" width="34" height="34"><b>PARADISE<span>GAMES</span></b></a><small>Independent games for TikTok LIVE.</small><a href="#main">Back to top ↑</a></div></footer>
+</body>
+</html>
