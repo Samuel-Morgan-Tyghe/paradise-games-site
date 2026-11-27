@@ -42,7 +42,7 @@ section, #main, #rehearsal { scroll-margin-top: 1.5rem; }
 .hero { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; min-height: 570px; padding-block: clamp(3rem, 5.4vw, 5rem); }
 .signal, .eyebrow { color: var(--lime); font-size: .74rem; font-weight: 850; letter-spacing: .16em; text-transform: uppercase; }
 .signal { display: flex; align-items: center; gap: .65rem; margin-bottom: 1.1rem; }
-.signal span { width: .55rem; height: .55rem; border-radius: 50%; background: var(--lime); box-shadow: 0 0 14px #d6fd5570; }
+.signal span { width: .55rem; height: .55rem; border-radius: 50%; background: var(--lime); }
 .hero h1 { font-size: clamp(3rem, 6.1vw, 6.15rem); font-weight: 900; line-height: .98; letter-spacing: -.085em; }
 .hero h1 em { font-style: normal; color: var(--lime); }
 .hero-copy > p:not(.signal) { max-width: 31ch; margin-top: 1.5rem; font-size: clamp(1.05rem, 1.5vw, 1.28rem); color: var(--muted); }
@@ -101,6 +101,16 @@ h2 { font-size: clamp(2.4rem, 5vw, 4.5rem); line-height: 1.02; font-weight: 900;
 .game-card__title { color: var(--ink); font-size: 1.2rem; font-weight: 850; line-height: 1.16; letter-spacing: -.035em; }
 .game-card__description { color: var(--muted); font-size: .84rem; line-height: 1.45; }
 .game-card__arrow { position: absolute; right: 1rem; bottom: 1rem; color: var(--lime); }
+.featured-games { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.game-card--ready .game-card__art { aspect-ratio: 16 / 10; }
+.game-card--ready .game-card__category, .game-card--development .game-card__category { font-size: .75rem; }
+.catalogue > .section-heading h2, .development-heading { letter-spacing: -.04em; }
+.development-heading { margin: clamp(2.5rem, 5vw, 4rem) 0 1rem; font-size: clamp(1.9rem, 3.4vw, 3rem); }
+.game-card--development, .game-card--development:hover { border-color: #3c4036; background: #1c1e1b; }
+.game-card--development .game-card__art { filter: grayscale(1) brightness(.68); }
+.game-card--development .game-card__category { color: #a7aaa3; }
+.game-card--development .game-card__title { color: #c0c3bc; }
+.game-card--development .game-card__body { padding: 1rem; }
 .catalogue-empty { grid-column: 1 / -1; border: 1px solid var(--line); padding: 2rem; color: var(--muted); }
 .game-dialog { width: min(650px, calc(100% - 36px)); max-height: calc(100% - 36px); padding: clamp(1rem, 3vw, 1.6rem); background: var(--surface); color: var(--ink); border: 1px solid #667352; border-radius: 6px; }
 .game-dialog::backdrop { background: #000c; }
@@ -178,10 +188,13 @@ h2 { font-size: clamp(2.4rem, 5vw, 4.5rem); line-height: 1.02; font-weight: 900;
   .game-card__title { font-size: 1rem; }
   .game-card__description { font-size: .79rem; }
   .game-card__arrow { right: .55rem; bottom: .35rem; }
+  .featured-games { grid-template-columns: 1fr; }
   .platforms, .site-footer .wrap { gap: .6rem; }
   .platforms article { padding: .85rem; }
   .site-footer small { display: none; }
 }
+
+.catalogue .game-card__description { font-size: .875rem; }
 @media (max-width: 350px) {
   .hero-actions, .platforms { display: grid; grid-template-columns: 1fr; }
 }

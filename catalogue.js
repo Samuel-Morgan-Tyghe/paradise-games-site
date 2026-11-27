@@ -1,7 +1,7 @@
 const games = [
-  {"id": "dont-touch-the-carpet", "title": "Don’t Touch the Carpet", "category": "Platforming", "description": "Leap between sets in a retro TV studio. Touch the carpet and the hoovers wake up.", "mark": "▧", "image": "./carpet-studio.webp"},
+  {"id": "dont-touch-the-carpet", "title": "Don’t Touch the Carpet", "category": "Platforming", "description": "Leap between sets in a retro TV studio. Touch the carpet and the hoovers wake up.", "mark": "▧", "image": "./art/carpet-gameplay.jpg", "ready": true},
+  {"id": "skybreak", "title": "Skybreak", "category": "Platforming", "description": "Climb a mountain of real footholds and rehearse gift effects on any of 50 routes.", "mark": "▲", "image": "./art/skybreak-gameplay.jpg", "ready": true},
   {"id": "catch-the-float", "title": "Catch the Float", "category": "Driving & flying", "description": "Board a runaway parade float and duck under the railway bridge.", "mark": "↝", "image": "./art/catch-the-float.webp"},
-  {"id": "skybreak", "title": "Skybreak", "category": "Platforming", "description": "Climb a mountain of real footholds and rehearse gift effects on any of 50 routes.", "mark": "▲", "image": "./art/skybreak.webp"},
   {"id": "wrong-floor", "title": "Wrong Floor", "category": "Platforming", "description": "Race a moving lift to deliver parcels and catch a rail if you miss.", "mark": "↕", "image": "./art/wrong-floor.webp"},
   {"id": "orbit-janitor", "title": "Orbit Janitor", "category": "Physics", "description": "Use suit thrusters and tethers to clear orbital stations.", "mark": "◉", "image": "./art/orbit-janitor.webp"},
   {"id": "house-move-from-hell", "title": "House Move from Hell", "category": "Physics", "description": "Carry furniture through tight rooms, stairwells and balconies.", "mark": "◧", "image": "./art/house-move-from-hell.webp"},
@@ -38,6 +38,7 @@ const rehearsalNotes = {
 };
 const filters = document.querySelector("#catalogue-filters");
 const search = document.querySelector("#catalogue-search");
+const featured = document.querySelector("#featured-games");
 const grid = document.querySelector("#catalogue-grid");
 const count = document.querySelector("#catalogue-count");
 const dialog = document.querySelector("#game-dialog");
@@ -75,7 +76,7 @@ function artFor(game, className) {
 }
 
 function showGame(game, trigger) {
-  if (!dialog || dialog.open) return;
+  if (!game.ready || !dialog || dialog.open) return;
   previousFocus = trigger;
   const close = create("button", "game-dialog__close", "×");
   close.type = "button";
@@ -103,8 +104,9 @@ function showGame(game, trigger) {
 }
 
 function cardFor(game) {
-  const card = create("button", "game-card");
-  card.type = "button";
+  const card = game.ready
+    ? create("button", "game-card game-card--ready")
+    : create("article", "game-card game-card--development");
   card.dataset.category = normal(game.category).replace(/ & | /g, "-");
   const body = create("span", "game-card__body");
   const title = create("span", "game-card__title", game.title);
@@ -113,18 +115,22 @@ function cardFor(game) {
   description.id = "game-description-" + game.id;
   card.setAttribute("aria-labelledby", title.id);
   card.setAttribute("aria-describedby", description.id);
-  const arrow = create("span", "game-card__arrow", "↗");
-  arrow.setAttribute("aria-hidden", "true");
-  body.append(create("span", "game-card__category", game.category), title, description, arrow);
+  body.append(create("span", "game-card__category", game.ready ? game.category : "In development"), title, description);
   card.append(artFor(game, "game-card__art"), body);
-  card.addEventListener("click", () => showGame(game, card));
+  if (game.ready) {
+    card.type = "button";
+    const arrow = create("span", "game-card__arrow", "↗");
+    arrow.setAttribute("aria-hidden", "true");
+    body.append(arrow);
+    card.addEventListener("click", () => showGame(game, card));
+  }
   return card;
 }
 
 function render() {
   const terms = normal(search?.value ?? "").trim().split(/\s+/).filter(Boolean);
   const matches = games.filter(game =>
-    (category === categories[0] || category === game.category) &&
+    !game.ready && (category === categories[0] || category === game.category) &&
     terms.every(term => normal(game.title + " " + game.category + " " + game.description).includes(term)));
   count.textContent = matches.length === 1 ? "1 game" : matches.length + " games";
   if (matches.length) {
@@ -152,6 +158,8 @@ function setCategory(chosen) {
   }
   render();
 }
+
+if (featured) featured.replaceChildren(...games.filter(game => game.ready).map(cardFor));
 
 if (filters && search && grid && count) {
   const buttons = categories.map(name => {

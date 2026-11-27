@@ -7,8 +7,8 @@
   <meta name="description" content="Explore 23 original Paradise Games titles built for TikTok LIVE, and try what a viewer can do to a run.">
   <title>Paradise Games · Games for TikTok LIVE</title>
   <link rel="icon" href="./paradise-tv.webp" type="image/webp">
-  <link rel="stylesheet" href="./style.css?v=catalogue">
-  <script type="module" src="./catalogue.js"></script>
+  <link rel="stylesheet" href="./style.css?v=ready-games">
+  <script type="module" src="./catalogue.js?v=ready-games"></script>
   <script type="module" src="./rehearsal.js"></script>
 </head>
 <body>
@@ -54,13 +54,12 @@
     </div>
 
     <section id="games" class="wrap catalogue" aria-labelledby="games-title">
-      <div class="section-heading">
-        <div><p class="eyebrow">The library</p><h2 id="games-title">Pick your chaos.</h2></div>
-        <p>From a haunted TV set to a runaway parade. Find a game and see how your viewers can get involved.</p>
-      </div>
+      <div class="section-heading"><h2 id="games-title">Ready to play</h2></div>
+      <div id="featured-games" class="catalogue-grid featured-games"></div>
+      <h2 class="development-heading">In development</h2>
       <div class="catalogue-controls">
-        <div id="catalogue-filters" class="catalogue-filters" aria-label="Filter games"></div>
-        <label class="search"><span class="sr-only">Search games</span><span aria-hidden="true">⌕</span><input id="catalogue-search" type="search" placeholder="Search games" autocomplete="off"></label>
+        <div id="catalogue-filters" class="catalogue-filters" aria-label="Filter in-development games"></div>
+        <label class="search"><span class="sr-only">Search in-development games</span><span aria-hidden="true">⌕</span><input id="catalogue-search" type="search" placeholder="Search games" autocomplete="off"></label>
       </div>
       <p id="catalogue-count" class="catalogue-count" role="status"></p>
       <div id="catalogue-grid" class="catalogue-grid"></div>
