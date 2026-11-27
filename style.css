@@ -66,7 +66,7 @@ section, #main, #rehearsal { scroll-margin-top: 1.5rem; }
 .facts-inner > div { padding: 1rem 1.5rem; border-left: 1px solid #343c2d; display: grid; gap: .05rem; }
 .facts-inner > div:last-child { border-right: 1px solid #343c2d; }
 .facts strong { color: var(--lime); font-weight: 850; font-size: 1.2rem; letter-spacing: -.035em; }
-.facts span { color: var(--muted); font-size: .78rem; }
+.facts span { color: var(--muted); font-size: .875rem; }
 .catalogue, .downloads, .faq { padding-block: clamp(3.6rem, 7vw, 7rem); }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 1rem 3rem; margin-bottom: 2rem; }
 h2 { font-size: clamp(2.4rem, 5vw, 4.5rem); line-height: 1.02; font-weight: 900; letter-spacing: -.075em; }
@@ -180,7 +180,7 @@ h2 { font-size: clamp(2.4rem, 5vw, 4.5rem); line-height: 1.02; font-weight: 900;
   .hero-screen figcaption { min-height: 60px; }
   .facts-inner > div { padding: .55rem .55rem; }
   .facts strong { font-size: .8rem; line-height: 1.15; }
-  .facts span { font-size: .66rem; line-height: 1.2; }
+  .facts span { line-height: 1.2; }
   .section-heading { align-items: start; flex-direction: column; }
   .search, .search input { width: 100%; }
   .catalogue-grid { gap: .6rem; }
