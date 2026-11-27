@@ -71,7 +71,7 @@ section, #main, #rehearsal { scroll-margin-top: 1.5rem; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 1rem 3rem; margin-bottom: 2rem; }
 h2 { font-size: clamp(2.4rem, 5vw, 4.5rem); line-height: 1.02; font-weight: 900; letter-spacing: -.075em; }
 .eyebrow { margin-bottom: .55rem; }
-.section-heading > p, .platforms p, .steps span, .faq details p { color: var(--muted); }
+.section-heading > p, .download-card p, .steps span, .faq details p { color: var(--muted); }
 .section-heading > p { max-width: 34ch; }
 .catalogue-controls { display: flex; justify-content: space-between; align-items: center; gap: 1rem; border-block: 1px solid var(--line); padding-block: .75rem; }
 .catalogue-filters { display: flex; align-items: center; flex-wrap: wrap; gap: .35rem .4rem; }
@@ -147,10 +147,9 @@ h2 { font-size: clamp(2.4rem, 5vw, 4.5rem); line-height: 1.02; font-weight: 900;
 .demo-actions [data-demo="save"] strong { color: var(--lime); }
 .demo-actions button:disabled { opacity: .55; }
 .demo-actions button span { font-size: .75rem; color: var(--muted); }
-.platforms { display: grid; grid-template-columns: repeat(2,1fr); gap: 1rem; }
-.platforms article { padding: 1.3rem; background: var(--surface); border: 1px solid var(--line); }
-.platforms h3 { font-size: 1.6rem; font-weight: 850; letter-spacing: -.04em; margin-bottom: .4rem; }
-.platforms .release-status { margin-top: 1rem; color: var(--lime); font-size: .82rem; font-weight: 800; }
+.download-card { padding: 1.3rem; background: var(--surface); border: 1px solid var(--line); }
+.download-card h3 { font-size: 1.6rem; font-weight: 850; letter-spacing: -.04em; margin-bottom: .4rem; }
+.download-card .release-status { margin-top: 1rem; color: var(--lime); font-size: .82rem; font-weight: 800; }
 .faq { display: grid; grid-template-columns: .8fr 1.2fr; gap: 2rem; padding-top: 0; }
 .faq details { border-top: 1px solid var(--line); }
 .faq details:last-child { border-bottom: 1px solid var(--line); }
@@ -189,14 +188,14 @@ h2 { font-size: clamp(2.4rem, 5vw, 4.5rem); line-height: 1.02; font-weight: 900;
   .game-card__description { font-size: .79rem; }
   .game-card__arrow { right: .55rem; bottom: .35rem; }
   .featured-games { grid-template-columns: 1fr; }
-  .platforms, .site-footer .wrap { gap: .6rem; }
-  .platforms article { padding: .85rem; }
+  .site-footer .wrap { gap: .6rem; }
+  .download-card { padding: .85rem; }
   .site-footer small { display: none; }
 }
 
 .catalogue .game-card__description { font-size: .875rem; }
 @media (max-width: 350px) {
-  .hero-actions, .platforms { display: grid; grid-template-columns: 1fr; }
+  .hero-actions { display: grid; grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }

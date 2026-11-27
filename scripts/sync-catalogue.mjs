@@ -107,8 +107,8 @@ export function syncCatalogue(html, library, metadata) {
   html = replaceSection(html, "development-games", `\n      <script type="application/json" id="development-games">[\n${json}\n      ]</script>\n      `);
   html = replaceSection(html, "ready-count", String(featured.length));
   html = replaceSection(html, "download-intro", downloads.length
-    ? "Choose an available Windows build below. Check the launcher and LIVE feed requirements for your platform."
-    : "Public installer downloads haven’t been posted. Here’s what you’ll need when they’re available.");
+    ? "Choose an available Windows build below."
+    : "The Windows installer will appear here when it’s available.");
   return replaceSection(html, "windows-downloads", downloads.length
     ? downloads.map(game => `<p class="release-status"><a href="${escapeHtml(game.windowsInstallerUrl)}">Download ${escapeHtml(game.title)} for Windows</a></p>`).join("")
     : '<p class="release-status">Public download pending</p>');
