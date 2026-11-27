@@ -173,6 +173,12 @@ if (filters && search && grid && count) {
   setCategory(categories[0]);
 }
 
+// Re-align direct catalogue links after the card grid has expanded.
+window.addEventListener("load", () => {
+  if (window.location.hash === "#games")
+    requestAnimationFrame(() => document.getElementById("games")?.scrollIntoView({ behavior: "instant" }));
+}, { once: true });
+
 if (dialog) {
   dialog.addEventListener("close", () => {
     if (previousFocus?.isConnected) previousFocus.focus();
