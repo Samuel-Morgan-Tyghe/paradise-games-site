@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#151614">
-  <meta name="description" content="Explore 23 original Paradise Games titles built for TikTok LIVE, and try what a viewer can do to a run.">
+  <meta name="description" content="Explore original Paradise Games titles built for TikTok LIVE, and try what a viewer can do to a run.">
   <title>Paradise Games · Games for TikTok LIVE</title>
   <link rel="icon" href="./paradise-tv.webp" type="image/webp">
   <link rel="stylesheet" href="./style.css?v=ready-games-legibility">
-  <script type="module" src="./catalogue.js?v=ready-games-anchor"></script>
-  <script type="module" src="./rehearsal.js"></script>
+  <script type="module" src="./catalogue.js?v=synced-catalogue"></script>
+  <script type="module" src="./rehearsal.js?v=reset-focus"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,7 +28,7 @@
       <div class="hero-copy">
         <p class="signal"><span aria-hidden="true"></span> Games for TikTok LIVE</p>
         <h1 id="hero-title">Your game.<br><em>Chat’s rules.</em></h1>
-        <p>Play two original games while your viewers change the run with gifts, follows and likes.</p>
+        <p>Play original games while your viewers change the run with gifts, follows and likes.</p>
         <div class="hero-actions">
           <a class="button primary" href="#games">Explore the games <span aria-hidden="true">↘</span></a>
           <a class="button secondary" href="#rehearsal">Try being chat <span aria-hidden="true">↗</span></a>
@@ -40,14 +40,14 @@
         </div>
         <figcaption>
           <div><span>Featured game</span><strong>Don’t Touch the Carpet</strong></div>
-          <a href="#games" data-game="dont-touch-the-carpet" aria-label="View Don’t Touch the Carpet">View game <span aria-hidden="true">↗</span></a>
+          <a href="#dont-touch-the-carpet" data-game="dont-touch-the-carpet" aria-label="View Don’t Touch the Carpet">View game <span aria-hidden="true">↗</span></a>
         </figcaption>
       </figure>
     </section>
 
     <div class="facts">
       <div class="wrap facts-inner">
-        <div><strong>2</strong><span>Games ready to play</span></div>
+        <div><strong><!-- ready-count:start -->2<!-- ready-count:end --></strong><span>Games ready to play</span></div>
         <div><strong>Windows + macOS</strong><span>Desktop launcher</span></div>
         <div><strong>TikFinity</strong><span>Real-time audience triggers</span></div>
       </div>
@@ -55,7 +55,30 @@
 
     <section id="games" class="wrap catalogue" aria-labelledby="games-title">
       <div class="section-heading"><h2 id="games-title">Ready to play</h2></div>
-      <div id="featured-games" class="catalogue-grid featured-games"></div>
+      <div id="featured-games" class="catalogue-grid featured-games">
+        <!-- featured-games:start -->
+        <a id="dont-touch-the-carpet" href="#dont-touch-the-carpet" data-game="dont-touch-the-carpet" data-rehearsal="Map a gift to start the reset countdown, save a run or hide the vintage hoover." class="game-card game-card--ready" aria-labelledby="game-title-dont-touch-the-carpet" aria-describedby="game-description-dont-touch-the-carpet game-availability-dont-touch-the-carpet">
+          <span class="game-card__art" aria-hidden="true"><img src="./art/carpet-gameplay.jpg" alt="" width="960" height="600" loading="lazy" decoding="async"></span>
+          <span class="game-card__body">
+            <span class="game-card__category">Platforming</span>
+            <span id="game-title-dont-touch-the-carpet" class="game-card__title">Don’t Touch the Carpet</span>
+            <span id="game-description-dont-touch-the-carpet" class="game-card__description">Leap between sets in a retro TV studio. Touch the carpet and the hoovers wake up.</span>
+            <span id="game-availability-dont-touch-the-carpet" class="game-card__description game-card__availability">Public launcher download pending.</span>
+            <span class="game-card__arrow" aria-hidden="true">↗</span>
+          </span>
+        </a>
+        <a id="skybreak" href="#skybreak" data-game="skybreak" data-rehearsal="Jump straight to a route from the Gift lab and rehearse an interaction before you go LIVE." class="game-card game-card--ready" aria-labelledby="game-title-skybreak" aria-describedby="game-description-skybreak game-availability-skybreak">
+          <span class="game-card__art" aria-hidden="true"><img src="./art/skybreak-gameplay.jpg" alt="" width="960" height="600" loading="lazy" decoding="async"></span>
+          <span class="game-card__body">
+            <span class="game-card__category">Platforming</span>
+            <span id="game-title-skybreak" class="game-card__title">Skybreak</span>
+            <span id="game-description-skybreak" class="game-card__description">Climb a mountain of real footholds and rehearse gift effects on any of 50 routes.</span>
+            <span id="game-availability-skybreak" class="game-card__description game-card__availability">Public launcher download pending.</span>
+            <span class="game-card__arrow" aria-hidden="true">↗</span>
+          </span>
+        </a>
+        <!-- featured-games:end -->
+      </div>
       <h2 class="development-heading">In development</h2>
       <div class="catalogue-controls">
         <div id="catalogue-filters" class="catalogue-filters" aria-label="Filter in-development games"></div>
@@ -63,7 +86,32 @@
       </div>
       <p id="catalogue-count" class="catalogue-count" role="status"></p>
       <div id="catalogue-grid" class="catalogue-grid"></div>
-      <noscript>Enable JavaScript to search and browse the full game catalogue.</noscript>
+      <!-- development-games:start -->
+      <script type="application/json" id="development-games">[
+        {"id":"catch-the-float","title":"Catch the Float","category":"Driving & flying","description":"Board a runaway parade float and duck under the railway bridge.","mark":"↝","image":"./art/catch-the-float.webp"},
+        {"id":"wrong-floor","title":"Wrong Floor","category":"Platforming","description":"Race a moving lift to deliver parcels and catch a rail if you miss.","mark":"↕","image":"./art/wrong-floor.webp"},
+        {"id":"orbit-janitor","title":"Orbit Janitor","category":"Physics","description":"Use suit thrusters and tethers to clear orbital stations.","mark":"◉","image":"./art/orbit-janitor.webp"},
+        {"id":"house-move-from-hell","title":"House Move from Hell","category":"Physics","description":"Carry furniture through tight rooms, stairwells and balconies.","mark":"◧","image":"./art/house-move-from-hell.webp"},
+        {"id":"flood-shift","title":"Flood Shift","category":"Puzzle & adventure","description":"Swim, climb and control the water in a 3D pumping station.","mark":"≈","image":"./art/flood-shift.webp"},
+        {"id":"goose-in-the-engine-room","title":"Goose in the Engine Room","category":"Physics","description":"Drag hoses through a tilting engine room as a very busy goose.","mark":"↬","image":"./art/goose-in-the-engine-room.webp"},
+        {"id":"the-star-before-dawn","title":"The Star Before Dawn","category":"Platforming","description":"Race across presents, swing into the Christmas tree and reach the star before dawn.","mark":"✦","image":"./art/the-star-before-dawn.webp"},
+        {"id":"high-voltage","title":"High Voltage","category":"Platforming","description":"Clip in, swing across pylons, and repair a collapsing span.","mark":"↗","image":"./art/high-voltage.webp"},
+        {"id":"air-freight","title":"Air Freight","category":"Driving & flying","description":"Fly a cargo helicopter and winch loads onto 50 delivery pads.","mark":"↑","image":"./art/air-freight.webp"},
+        {"id":"the-floor-is-soup","title":"The Floor Is Soup","category":"Platforming","description":"Climb above rising soup and reach the giant crouton.","mark":"≈"},
+        {"id":"loose-moose","title":"Loose Moose","category":"Driving & flying","description":"Steer a moose through a hotel before it destroys the buffet.","mark":"↪"},
+        {"id":"the-last-gondola","title":"The Last Gondola","category":"Physics","description":"Balance a swinging cabin and catch the station ring before it passes.","mark":"◇"},
+        {"id":"marble-works","title":"Marble Works","category":"Physics","description":"Race a marble through a giant machine and reach the last diverter.","mark":"●","image":"./art/marble-works.webp"},
+        {"id":"the-fridge-has-legs","title":"The Fridge Has Legs","category":"Physics","description":"Hang onto a walking fridge and reach the handle before the door kicks shut.","mark":"▤","image":"./art/the-fridge-has-legs.webp"},
+        {"id":"twenty-pigeons","title":"Twenty Pigeons in a Trench Coat","category":"Physics","description":"Keep a stack of pigeons upright while sneaking through a restaurant.","mark":"≋","image":"./art/twenty-pigeons.webp"},
+        {"id":"moon-tow","title":"Moon Tow","category":"Driving & flying","description":"Drive a tow truck with the moon on its winch.","mark":"☾","image":"./art/moon-tow.webp"},
+        {"id":"sneeze-courier","title":"Sneeze Courier","category":"Platforming","description":"Sneeze across the city and deliver fragile parcels intact.","mark":"↝","image":"./art/sneeze-courier.webp"},
+        {"id":"outrun-your-own-shadow","title":"Outrun Your Own Shadow","category":"Puzzle & adventure","description":"Move streetlamps to escape your pursuing shadow across the rooftops.","mark":"◐","image":"./art/outrun-your-own-shadow.webp"},
+        {"id":"laundromat-black-hole","title":"Laundromat Black Hole","category":"Physics","description":"Cross furniture orbiting inside a washing machine to recover a sock.","mark":"◎","image":"./art/laundromat-black-hole.webp"},
+        {"id":"your-boss-is-a-balloon","title":"Your Boss Is a Balloon","category":"Physics","description":"Escort an inflatable boss through awkward corridors and high winds.","mark":"○","image":"./art/your-boss-is-a-balloon.webp"},
+        {"id":"frog-court","title":"Frog Court","category":"Puzzle & adventure","description":"Swing and catch drifting evidence in a flooded courtroom.","mark":"◇","image":"./art/frog-court.webp"}
+      ]</script>
+      <!-- development-games:end -->
+      <noscript>Enable JavaScript to browse the games in development.</noscript>
       <dialog id="game-dialog" class="game-dialog" aria-labelledby="game-dialog-title"></dialog>
     </section>
 
@@ -83,9 +131,10 @@
           <div class="rehearsal-header"><div><p class="eyebrow">Interactive rehearsal</p><h3 id="rehearsal-title">You’re the audience.</h3></div><span class="rehearsal-tag"><span aria-hidden="true">●</span> Practice</span></div>
           <div class="demo-screen">
             <div class="demo-surface">
-              <div><span class="level-label">Current level</span><output id="demo-level">07</output></div>
-              <p id="demo-status" role="status">The run is yours to interrupt.</p>
+              <div><span class="level-label">Current level</span><span id="demo-level">07</span></div>
+              <p id="demo-status">The run is yours to interrupt.</p>
             </div>
+            <p id="demo-announcement" class="sr-only" role="status" aria-atomic="true"></p>
             <div class="demo-track" aria-hidden="true"><span id="demo-progress"></span></div>
           </div>
           <div class="demo-actions" aria-label="Send a rehearsal action">
@@ -101,10 +150,10 @@
     <section id="downloads" class="wrap downloads" aria-labelledby="download-title">
       <div class="section-heading">
         <div><p class="eyebrow">The launcher</p><h2 id="download-title">Get Paradise Games.</h2></div>
-        <p>Public installer downloads haven’t been posted. Here’s what you’ll need when they’re available.</p>
+        <p><!-- download-intro:start -->Public installer downloads haven’t been posted. Here’s what you’ll need when they’re available.<!-- download-intro:end --></p>
       </div>
       <div class="platforms">
-        <article><h3>Windows</h3><p>Paradise Games launcher and TikFinity Desktop for real LIVE events.</p><p class="release-status">Public download pending</p></article>
+        <article><h3>Windows</h3><p>Paradise Games launcher and TikFinity Desktop for real LIVE events.</p><!-- windows-downloads:start --><p class="release-status">Public download pending</p><!-- windows-downloads:end --></article>
         <article><h3>macOS</h3><p>Apple silicon and Intel. A compatible local feed is required for real LIVE events.</p><p class="release-status">Public download pending</p></article>
       </div>
     </section>
