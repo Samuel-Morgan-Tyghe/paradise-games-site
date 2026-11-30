@@ -40,7 +40,6 @@ section, #main, #rehearsal { scroll-margin-top: 1.5rem; }
 .site-header .nav-download { padding: .55rem .9rem; border: 1px solid #646959; }
 .nav-download span { color: var(--lime); margin-left: .25rem; }
 .hero { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; min-height: 570px; padding-block: clamp(3rem, 5.4vw, 5rem); }
-.eyebrow { color: var(--lime); font-size: .75rem; font-weight: 850; letter-spacing: .13em; text-transform: uppercase; }
 .hero h1 { font-size: clamp(3rem, 6.1vw, 6rem); font-weight: 900; line-height: .98; letter-spacing: -.04em; }
 .hero h1 em { font-style: normal; color: var(--lime); }
 .hero-copy > p { max-width: 36ch; margin-top: 1.5rem; font-size: clamp(1.05rem, 1.5vw, 1.28rem); color: var(--muted); }
@@ -68,7 +67,6 @@ section, #main, #rehearsal { scroll-margin-top: 1.5rem; }
 .catalogue, .downloads, .faq { padding-block: clamp(3.6rem, 7vw, 7rem); }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 1rem 3rem; margin-bottom: 2rem; }
 h2 { font-size: clamp(2.4rem, 5vw, 4.5rem); line-height: 1.02; font-weight: 900; letter-spacing: -.04em; }
-.eyebrow { margin-bottom: .55rem; }
 .section-heading > p, .download-card p, .steps span, .faq details p { color: var(--muted); }
 .section-heading > p { max-width: 34ch; }
 .catalogue-controls { display: flex; justify-content: space-between; align-items: center; gap: 1rem; border-block: 1px solid var(--line); padding-block: .75rem; }
@@ -116,7 +114,7 @@ h2 { font-size: clamp(2.4rem, 5vw, 4.5rem); line-height: 1.02; font-weight: 900;
 .game-dialog a { color: var(--lime); }
 .game-dialog button { min-height: 44px; padding: .55rem .8rem; color: var(--ink); background: var(--raised); border: 1px solid #666f5b; }
 .game-dialog__close { float: right; }
-.how { background: #1a2119; border-block: 1px solid #384032; padding-block: clamp(3.4rem, 6vw, 5.8rem); }
+.how { background: #1a2119; border-block: 1px solid #384032; padding: clamp(3.4rem, 6vw, 5.8rem) 0; }
 .how-inner { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
 .steps { list-style: none; counter-reset: step; padding: 0; margin: 1.8rem 0 0; }
 .steps li { counter-increment: step; display: grid; grid-template-columns: 2.8rem 1fr; align-items: center; gap: .1rem .6rem; border-top: 1px solid #455041; padding: .8rem 0; }
